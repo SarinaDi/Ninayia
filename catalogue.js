@@ -2,6 +2,7 @@ const catalogue = [
   {
     "title": "La vie devant nous · Album 1",
     "artist": "Kaël",
+    "buyUrl": "https://payhip.com/b/9hNv2",
     "releaseDate": "2026-11-05",
     "image": "assets/covers/la-vie-devant-nous-album-1.webp",
     "tracks": [
