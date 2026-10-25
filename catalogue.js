@@ -1,30 +1,58 @@
 const catalogue = [
-{
-  "title": "La Librairie des histoires inachevées · Album 1",
-  "buyUrl": "https://payhip.com/b/XhnMH",
-  "image": "assets/covers/librairie-histoires-inachevees-album-1.webp",
-  "tracks": [
-    "La librairie après minuit",
-    "Le livre sans auteur",
-    "Tout ce qu’elle n’a pas dit",
-    "Derrière tes silences",
-    "La lettre au fond du tiroir",
-    "Une chance de le dire",
-    "Ce que ton regard me rappelle",
-    "À l’heure où tu n’es pas venu",
-    "Je t’ai attendu là-bas",
-    "Deux versions du même soir",
-    "Là où nous devions nous retrouver",
-    "Je l’ai vu aussi",
-    "Je m’en souviens maintenant"
-  ]
-},
   {
-  "title": "Les Oubliés de Minuit · Album 2",
+    "title": "La vie devant nous · Album 1",
+    "artist": "Kaël",
+    "releaseDate": "2026-11-05",
+    "image": "assets/covers/la-vie-devant-nous-album-1.webp",
+    "tracks": [
+      "Tant que tu es là",
+      "Ceux qu’on ne remarque pas",
+      "Regarde jusqu’où tu es arrivé",
+      "Tu n’as encore rien vu",
+      "Le jour où tout a changé",
+      "Une raison de sourire",
+      "Ceux qui restent",
+      "La beauté de l’imprévu",
+      "Même les plus forts",
+      "Il suffit parfois d’un geste",
+      "La chance d’être ici",
+      "Tout ce qui nous attend"
+    ]
+  },
+  {
+    "title": "Et maintenant ?",
+    "releaseDate": "2026-10-20",
+    "image": "assets/covers/et-maintenant.svg",
+    "buyUrl": "https://payhip.com/b/plUEw",
+    "buyLabel": "Acheter la chanson ↗",
+    "tracks": []
+  },
+  {
+    "title": "La Librairie des histoires inachevées · Album 1",
+    "buyUrl": "https://payhip.com/b/XhnMH",
+    "image": "assets/covers/librairie-histoires-inachevees-album-1.webp",
+    "tracks": [
+      "La librairie après minuit",
+      "Le livre sans auteur",
+      "Tout ce qu’elle n’a pas dit",
+      "Derrière tes silences",
+      "La lettre au fond du tiroir",
+      "Une chance de le dire",
+      "Ce que ton regard me rappelle",
+      "À l’heure où tu n’es pas venu",
+      "Je t’ai attendu là-bas",
+      "Deux versions du même soir",
+      "Là où nous devions nous retrouver",
+      "Je l’ai vu aussi",
+      "Je m’en souviens maintenant"
+    ]
+  },
+  {
+    "title": "Les Oubliés de Minuit · Album 2",
     "buyUrl": "https://payhip.com/b/RWbuJ",
-  "image": "assets/covers/album-2-les-oublies-de-minuit.webp",
-  "tracks": []
-},
+    "image": "assets/covers/album-2-les-oublies-de-minuit.webp",
+    "tracks": []
+  },
   {
     "title": "Les Oubliés de Minuit · Album 1",
     "buyUrl": "https://payhip.com/b/GWx9a",
@@ -273,13 +301,47 @@ const catalogue = [
     ]
   }
 ];
+
 const root=document.querySelector('#catalogue');
-for(const item of catalogue){
- const card=document.createElement('article');card.className='catalogue-card';
- if(item.image){const image=document.createElement('img');image.src=item.image;image.alt='Jaquette de '+item.title;image.loading='lazy';image.width=1000;image.height=1000;card.append(image)}
- else {const art=document.createElement('div');art.className='missing-cover';art.textContent='✦';art.setAttribute('aria-hidden','true');card.append(art)}
- const title=document.createElement('h3');title.textContent=item.title;card.append(title);
- if(item.tracks.length){const details=document.createElement('details');const summary=document.createElement('summary');summary.textContent='Voir les chansons';details.append(summary);const list=document.createElement('ul');for(const track of item.tracks){const li=document.createElement('li');li.textContent=track;list.append(li)}details.append(list);card.append(details)}
- if(item.buyUrl){const link=document.createElement('a');link.className='button';link.href=item.buyUrl;link.target='_blank';link.rel='noopener noreferrer';link.textContent=item.buyLabel||'Acheter l’album ↗';link.setAttribute('aria-label','Acheter '+item.title+' sur Payhip');link.style.margin='1rem';card.append(link)}
- root.append(card);
+const upcomingSection=document.querySelector('#a-venir');
+const upcomingRoot=upcomingSection?.querySelector('.upcoming-grid');
+const dateFormatter=new Intl.DateTimeFormat('fr-BE',{day:'numeric',month:'long',year:'numeric',timeZone:'Europe/Brussels'});
+function belgianToday(now=new Date()){
+ return new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Brussels',year:'numeric',month:'2-digit',day:'2-digit'}).format(now);
 }
+function releaseDateLabel(date){return dateFormatter.format(new Date(date+'T12:00:00Z'))}
+function addPurchaseLink(card,item){
+ if(!item.buyUrl)return;
+ const link=document.createElement('a');link.className='button';link.href=item.buyUrl;link.target='_blank';link.rel='noopener noreferrer';link.textContent=item.buyLabel||'Acheter l’album ↗';link.setAttribute('aria-label','Acheter '+item.title+' sur Payhip');link.style.margin='1rem';card.append(link);
+}
+function renderReleases(today=belgianToday()){
+ root.replaceChildren();
+ const future=catalogue.filter(item=>item.releaseDate&&item.releaseDate>today);
+ for(const item of catalogue){
+  if(item.releaseDate&&item.releaseDate>today)continue;
+  const card=document.createElement('article');card.className='catalogue-card';
+  if(item.image){const image=document.createElement('img');image.src=item.image;image.alt='Jaquette de '+item.title;image.loading='lazy';image.width=1000;image.height=1000;card.append(image)}
+  else {const art=document.createElement('div');art.className='missing-cover';art.textContent='✦';art.setAttribute('aria-hidden','true');card.append(art)}
+  const title=document.createElement('h3');title.textContent=item.title;card.append(title);
+  if(item.releaseDate){const date=document.createElement('p');date.className='meta';date.style.cssText='text-align:center;padding:0 1rem';date.textContent='Sortie : '+releaseDateLabel(item.releaseDate);card.append(date)}
+  if(item.tracks.length){const details=document.createElement('details');const summary=document.createElement('summary');summary.textContent='Voir les chansons';details.append(summary);const list=document.createElement('ul');for(const track of item.tracks){const li=document.createElement('li');li.textContent=track;list.append(li)}details.append(list);card.append(details)}
+  addPurchaseLink(card,item);root.append(card);
+ }
+ if(upcomingRoot){
+  upcomingRoot.replaceChildren();
+  for(const item of future){
+   const card=document.createElement('article');const image=document.createElement('img');image.src=item.image;image.alt='Jaquette de '+item.title;image.width=1000;image.height=1000;image.loading='lazy';card.append(image);
+   const body=document.createElement('div');const date=document.createElement('p');date.className='meta';date.textContent='Sortie sur les plateformes · '+releaseDateLabel(item.releaseDate);body.append(date);
+   const title=document.createElement('h3');title.textContent=item.title;body.append(title);
+   if(item.artist){const artist=document.createElement('p');artist.textContent=item.artist;body.append(artist)}
+   addPurchaseLink(body,item);card.append(body);upcomingRoot.append(card);
+  }
+  upcomingSection.hidden=future.length===0;
+ }
+ for(const announcement of document.querySelectorAll('[data-upcoming-release]'))announcement.hidden=announcement.dataset.upcomingRelease<=today;
+}
+let renderedDay=belgianToday();
+renderReleases(renderedDay);
+function refreshReleaseDay(){const today=belgianToday();if(today!==renderedDay){renderedDay=today;renderReleases(today)}}
+setInterval(refreshReleaseDay,60000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshReleaseDay()});
