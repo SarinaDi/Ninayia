@@ -1,5 +1,19 @@
 const catalogue = [
 {
+  "title": "À ma façon",
+  "artist": "Ninayia",
+  "releaseDate": "2026-12-23",
+  "image": "assets/covers/a-ma-facon.webp",
+  "tracks": []
+},
+{
+  "title": "Quand nos voix se rencontrent · Album 1",
+  "artist": "SHANE . NINAYIA",
+  "upcoming": true,
+  "image": "assets/covers/shane-ninayia-album-1.webp",
+  "tracks": []
+},
+{
   "title": "La Librairie des histoires inachevées · Album 2",
   "releaseDate": "2026-12-08",
   "image": "assets/covers/librairie-histoires-inachevees-album-2.jpg",
@@ -345,9 +359,9 @@ function addPurchaseLink(card,item){
 }
 function renderReleases(today=belgianToday()){
  root.replaceChildren();
- const future=catalogue.filter(item=>item.releaseDate&&item.releaseDate>today);
+ const future=catalogue.filter(item=>item.upcoming||(item.releaseDate&&item.releaseDate>today));
  for(const item of catalogue){
-  if(item.releaseDate&&item.releaseDate>today)continue;
+  if(item.upcoming||(item.releaseDate&&item.releaseDate>today))continue;
   const card=document.createElement('article');card.className='catalogue-card';
   if(item.image){const image=document.createElement('img');image.src=item.image;image.alt='Jaquette de '+item.title;image.loading='lazy';image.width=1000;image.height=1000;card.append(image)}
   else {const art=document.createElement('div');art.className='missing-cover';art.textContent='✦';art.setAttribute('aria-hidden','true');card.append(art)}
@@ -361,7 +375,7 @@ function renderReleases(today=belgianToday()){
   upcomingRoot.replaceChildren();
   for(const item of future){
    const card=document.createElement('article');const image=document.createElement('img');image.src=item.image;image.alt='Jaquette de '+item.title;image.width=1000;image.height=1000;image.loading='lazy';card.append(image);
-   const body=document.createElement('div');const date=document.createElement('p');date.className='meta';date.textContent='Sortie sur les plateformes · '+releaseDateLabel(item.releaseDate);body.append(date);
+   const body=document.createElement('div');const date=document.createElement('p');date.className='meta';date.textContent=item.releaseDate?'Sortie sur les plateformes · '+releaseDateLabel(item.releaseDate):'Bientôt disponible';body.append(date);
    const title=document.createElement('h3');title.textContent=item.title;body.append(title);
    if(item.artist){const artist=document.createElement('p');artist.textContent=item.artist;body.append(artist)}
    addPurchaseLink(body,item);card.append(body);upcomingRoot.append(card);
