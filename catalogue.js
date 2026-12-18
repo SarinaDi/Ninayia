@@ -9,7 +9,7 @@ const catalogue = [
 {
   "title": "Quand nos voix se rencontrent · Album 1",
   "artist": "SHANE . NINAYIA",
-  "upcoming": true,
+  "releaseDate": "2026-12-24",
   "image": "assets/covers/shane-ninayia-album-1.webp",
   "tracks": []
 },
