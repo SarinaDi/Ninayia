@@ -1,0 +1,546 @@
+{
+  "updated": "2026-12-22",
+  "timezone": "Europe/Brussels",
+  "events": [
+    {
+      "date": "2026-12-21",
+      "type": "clip",
+      "artist": "SHANE en concert",
+      "status": "publie",
+      "time": "",
+      "link": "https://www.youtube.com/watch?v=98hvx_0J358",
+      "title": "4. Derrière mon sourire"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "album",
+      "artist": "Ninayia",
+      "status": "confirme",
+      "time": "",
+      "link": "https://ditto.fm/a-ma-facon-ninayia",
+      "title": "À ma façon"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "clip",
+      "artist": "SHANE en concert",
+      "status": "previsionnel",
+      "time": "17:00",
+      "link": "",
+      "title": "5. À ceux qui ont cru en moi"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "album",
+      "artist": "SHANE . NINAYIA",
+      "status": "confirme",
+      "time": "",
+      "link": "https://ditto.fm/quand-nos-voix-se-rencontrent-ninayia",
+      "title": "Quand nos voix se rencontrent · Album 1"
+    },
+    {
+      "date": "2026-12-25",
+      "type": "clip",
+      "artist": "SHANE en concert",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "6. Oublions le monde ce soir"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "clip",
+      "artist": "SHANE en concert",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "7. Le monde à portée de main"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "clip",
+      "artist": "SHANE en concert",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "8. Une dernière chanson"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "13. C’est censé être un rendez-vous ?"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "album",
+      "artist": "Shane",
+      "status": "confirme",
+      "time": "",
+      "link": "",
+      "title": "Au-delà des projecteurs · Concert de Shane"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "14. Je crois que je t’aime bien"
+    },
+    {
+      "date": "2027-01-04",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "15. Arrête de me faire sourire"
+    },
+    {
+      "date": "2027-01-06",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "16. Une place à côté de toi"
+    },
+    {
+      "date": "2027-01-08",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "17. Presque un baiser"
+    },
+    {
+      "date": "2027-01-10",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "18. Pas seulement une chanson"
+    },
+    {
+      "date": "2027-01-12",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "19. Celle qui connaissait les mots"
+    },
+    {
+      "date": "2027-01-14",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "20. La vérité entre les lignes"
+    },
+    {
+      "date": "2027-01-16",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "21. On peut tout se dire"
+    },
+    {
+      "date": "2027-01-18",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "22. J’ai quelque chose à t’avouer"
+    },
+    {
+      "date": "2027-01-20",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "23. Cette fois, embrasse-moi"
+    },
+    {
+      "date": "2027-01-22",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "24. Le début de notre histoire"
+    },
+    {
+      "date": "2027-01-24",
+      "type": "album",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "Entre les notes et les sentiments · Album 2"
+    },
+    {
+      "date": "2027-01-26",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "25. Tu m’énerves, mais je t’aime"
+    },
+    {
+      "date": "2027-01-28",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "26. Et pourtant, tu m’adores"
+    },
+    {
+      "date": "2027-01-30",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "27. Encore cinq minutes"
+    },
+    {
+      "date": "2027-02-01",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "28. Quand la scène nous sépare"
+    },
+    {
+      "date": "2027-02-03",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "29. Même à l’autre bout du monde"
+    },
+    {
+      "date": "2027-02-05",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "30. Tu es jalouse, peut-être ?"
+    },
+    {
+      "date": "2027-02-07",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "31. Moi, jalouse ? Jamais !"
+    },
+    {
+      "date": "2027-02-09",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "32. Notre première dispute"
+    },
+    {
+      "date": "2027-02-11",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "33. Viens, on fait la paix"
+    },
+    {
+      "date": "2027-02-13",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "34. Un tiroir pour tes affaires"
+    },
+    {
+      "date": "2027-02-15",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "35. Et si on vivait ensemble ?"
+    },
+    {
+      "date": "2027-02-17",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "36. Notre petit monde"
+    },
+    {
+      "date": "2027-02-19",
+      "type": "album",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "L’amour au quotidien · Album 3"
+    },
+    {
+      "date": "2027-02-21",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "37. Pas besoin d’une occasion"
+    },
+    {
+      "date": "2027-02-23",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "38. Je n’ai pas l’habitude"
+    },
+    {
+      "date": "2027-02-25",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "39. Tu n’as rien à faire pour mériter ça"
+    },
+    {
+      "date": "2027-02-27",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "40. Je t’aime même quand tu chantes faux"
+    },
+    {
+      "date": "2027-03-01",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "41. Oups, j’ai publié la vidéo"
+    },
+    {
+      "date": "2027-03-03",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "42. À mon tour de te faire honte"
+    },
+    {
+      "date": "2027-03-05",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "43. Le privilège de t’aimer"
+    },
+    {
+      "date": "2027-03-07",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "44. Qu’est-ce que tu me caches ?"
+    },
+    {
+      "date": "2027-03-09",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "45. Comment vais-je lui demander ?"
+    },
+    {
+      "date": "2027-03-11",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "46. Une question pour la vie"
+    },
+    {
+      "date": "2027-03-13",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "47. Évidemment que oui"
+    },
+    {
+      "date": "2027-03-15",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "48. Tous nos lendemains"
+    },
+    {
+      "date": "2027-03-17",
+      "type": "album",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "Tous nos lendemains · Album 4"
+    },
+    {
+      "date": "2027-03-19",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "49. Par où on commence ?"
+    },
+    {
+      "date": "2027-03-21",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "50. Il faut bien goûter le gâteau"
+    },
+    {
+      "date": "2027-03-23",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "51. Un mariage, pas un festival !"
+    },
+    {
+      "date": "2027-03-25",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "52. Interdit de voir la robe !"
+    },
+    {
+      "date": "2027-03-27",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "53. Et si je trébuche ?"
+    },
+    {
+      "date": "2027-03-29",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "54. Trois invités à quatre pattes"
+    },
+    {
+      "date": "2027-03-31",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "55. Demain, je t’épouse"
+    },
+    {
+      "date": "2027-04-02",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "56. Titre à découvrir"
+    },
+    {
+      "date": "2027-04-04",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "57. Titre à découvrir"
+    },
+    {
+      "date": "2027-04-06",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "58. Titre à découvrir"
+    },
+    {
+      "date": "2027-04-08",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "59. Titre à découvrir"
+    },
+    {
+      "date": "2027-04-10",
+      "type": "clip",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "60. Titre à découvrir"
+    },
+    {
+      "date": "2027-04-12",
+      "type": "album",
+      "artist": "SHANE . NINAYIA",
+      "status": "previsionnel",
+      "time": "",
+      "link": "",
+      "title": "Pour le meilleur et pour les fous rires · Album 5"
+    }
+  ]
+}
