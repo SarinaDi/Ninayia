@@ -24,9 +24,9 @@
       "date": "2026-12-23",
       "type": "clip",
       "artist": "SHANE en concert",
-      "status": "previsionnel",
+      "status": "publie",
       "time": "07:00",
-      "link": "",
+      "link": "https://www.youtube.com/watch?v=lPkxVB5vdxs",
       "title": "5. À ceux qui ont cru en moi"
     },
     {
@@ -42,7 +42,7 @@
       "date": "2026-12-25",
       "type": "clip",
       "artist": "SHANE en concert",
-      "status": "previsionnel",
+      "status": "confirme",
       "time": "07:00",
       "link": "",
       "title": "6. Oublions le monde ce soir"
