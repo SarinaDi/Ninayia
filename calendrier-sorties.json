@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-26",
   "timezone": "Europe/Brussels",
   "events": [
     {
@@ -75,15 +75,6 @@
       "title": "13. C’est censé être un rendez-vous ?"
     },
     {
-      "date": "2027-01-01",
-      "type": "album",
-      "artist": "Shane",
-      "status": "confirme",
-      "time": "",
-      "link": "",
-      "title": "Au-delà des projecteurs · Concert de Shane"
-    },
-    {
       "date": "2027-01-02",
       "type": "clip",
       "artist": "SHANE . NINAYIA",
@@ -100,6 +91,15 @@
       "time": "07:00",
       "link": "",
       "title": "15. Arrête de me faire sourire"
+    },
+    {
+      "date": "2027-01-06",
+      "type": "album",
+      "artist": "Shane",
+      "status": "confirme",
+      "time": "",
+      "link": "",
+      "title": "Au-delà des projecteurs · Concert de Shane"
     },
     {
       "date": "2027-01-06",
