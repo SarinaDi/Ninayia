@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "timezone": "Europe/Brussels",
   "events": [
     {
@@ -39,22 +39,67 @@
       "title": "Quand nos voix se rencontrent · Album 1"
     },
     {
+      "date": "2026-12-24",
+      "type": "clip",
+      "artist": "Ninayia",
+      "status": "publie",
+      "time": "",
+      "link": "https://www.youtube.com/watch?v=BQ_He3WEbsE",
+      "title": "Un Noël pour tous"
+    },
+    {
       "date": "2026-12-25",
       "type": "clip",
       "artist": "SHANE en concert",
-      "status": "confirme",
+      "status": "publie",
       "time": "07:00",
-      "link": "",
+      "link": "https://www.youtube.com/watch?v=pv0hfhtYaXs",
       "title": "6. Oublions le monde ce soir"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "clip",
+      "artist": "Ninayia",
+      "status": "publie",
+      "time": "",
+      "link": "https://www.facebook.com/reel/1562959716899129",
+      "title": "Jamais en arrière"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "clip",
+      "artist": "Ninayia",
+      "status": "publie",
+      "time": "",
+      "link": "https://www.tiktok.com/@ninayia29/video/7723681637719903521",
+      "title": "Ceux qui passent"
     },
     {
       "date": "2026-12-27",
       "type": "clip",
       "artist": "SHANE en concert",
-      "status": "previsionnel",
+      "status": "publie",
       "time": "07:00",
-      "link": "",
+      "link": "https://www.youtube.com/watch?v=agkcqGOYMOI",
       "title": "7. Le monde à portée de main"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "clip",
+      "artist": "Ninayia",
+      "status": "publie",
+      "time": "",
+      "link": "https://www.youtube.com/watch?v=6OxvuNGEnXc",
+      "title": "Personne ne mérite la peur"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "clip",
+      "artist": "Ninayia",
+      "status": "publie",
+      "time": "",
+      "link": "https://www.youtube.com/watch?v=g69ox07kHA0",
+      "title": "Combien de silences encore ?"
     },
     {
       "date": "2026-12-29",
