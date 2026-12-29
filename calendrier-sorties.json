@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "timezone": "Europe/Brussels",
   "events": [
     {
@@ -102,19 +102,28 @@
       "title": "Combien de silences encore ?"
     },
     {
+      "date": "2026-12-28",
+      "type": "clip",
+      "artist": "Ninayia",
+      "status": "publie",
+      "time": "",
+      "link": "https://www.youtube.com/watch?v=A8qkeXisLkU",
+      "title": "Bienvenue dans mes univers"
+    },
+    {
       "date": "2026-12-29",
       "type": "clip",
       "artist": "SHANE en concert",
-      "status": "previsionnel",
+      "status": "publie",
       "time": "07:00",
-      "link": "",
+      "link": "https://www.tiktok.com/@ninayia29/video/7724601635481160993",
       "title": "8. Une dernière chanson"
     },
     {
       "date": "2026-12-31",
       "type": "clip",
       "artist": "SHANE . NINAYIA",
-      "status": "previsionnel",
+      "status": "confirme",
       "time": "07:00",
       "link": "",
       "title": "13. C’est censé être un rendez-vous ?"

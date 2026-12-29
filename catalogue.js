@@ -1,45 +1,55 @@
 const catalogue = [
-{
-  "title": "À ma façon",
-  "artist": "Ninayia",
-  "releaseDate": "2026-12-23",
-  "image": "assets/covers/a-ma-facon.webp",
-  "tracks": []
-},
-{
-  "title": "Quand nos voix se rencontrent · Album 1",
-  "artist": "SHANE . NINAYIA",
-  "releaseDate": "2026-12-24",
-  "image": "assets/covers/shane-ninayia-album-1.webp",
-  "tracks": []
-},
-{
-  "title": "La Librairie des histoires inachevées · Album 2",
-  "releaseDate": "2026-12-08",
-  "image": "assets/covers/librairie-histoires-inachevees-album-2.jpg",
-  "listenUrl": "https://music.amazon.es/albums/B0HTKFMFJQ",
-  "tracks": [
-    "Livre 3 - 1. Ce Que J’ai Cru De Toi",
-    "Livre 3 - 2. La vérité trop tard",
-    "Livre 3 - 3. Avant De Te Condamner",
-    "Livre 3 - 4. Pardonner Sans Revenir",
-    "Entre les livres 3 et 4. Et si c’était nous_",
-    "Livre 4 - 1. Quand Nos Rêves Se Touchent",
-    "Livre 4 - 2. De l’autre côté du sommeil",
-    "Livre 4 - 3. Ne Te Réveille Pas Encore",
-    "Livre 4 - 4. Retrouve-moi les yeux ouverts",
-    "Entre les livres 4 et 5. Choisis-moi dans cette vie",
-    "Livre 5 - 1. Si Demain Nous Manque",
-    "Livre 5 - 2. Aimer Malgré L’horloge",
-    "Livre 5 - 3. Tout Ce Que Nous Avons Encore",
-    "Livre 5 - 4. Même une seule vie",
-    "Après le Livre 5. 1-Nous nous sommes déjà aimés",
-    "Après le Livre 5. 2-La pièce qui ne devait pas s’ouvrir",
-    "Après le Livre 5. 3-Les pages arrachées de nos vies",
-    "Après le Livre 5. 4-Le premier livre sans auteur",
-    "Après le Livre 5. 5-La dernière page de notre histoire"
-  ]
-},
+  {
+    "title": "Au-delà des projecteurs · Concert de Shane",
+    "artist": "Shane",
+    "releaseDate": "2027-01-06",
+    "image": "assets/covers/shane-au-dela-des-projecteurs.webp",
+    "tracks": []
+  },
+  {
+    "title": "Quand nos voix se rencontrent · Album 1",
+    "artist": "SHANE . NINAYIA",
+    "releaseDate": "2026-12-24",
+    "image": "assets/covers/shane-ninayia-album-1.webp",
+    "tracks": [],
+    "listenUrl": "https://ditto.fm/quand-nos-voix-se-rencontrent-ninayia"
+  },
+  {
+    "title": "À ma façon",
+    "artist": "Ninayia",
+    "releaseDate": "2026-12-23",
+    "image": "assets/covers/a-ma-facon.webp",
+    "tracks": [],
+    "listenUrl": "https://ditto.fm/a-ma-facon-ninayia",
+    "listenLabel": "Écouter ↗"
+  },
+  {
+    "title": "La Librairie des histoires inachevées · Album 2",
+    "releaseDate": "2026-12-08",
+    "image": "assets/covers/librairie-histoires-inachevees-album-2.jpg",
+    "listenUrl": "https://music.amazon.es/albums/B0HTKFMFJQ",
+    "tracks": [
+      "Livre 3 - 1. Ce Que J’ai Cru De Toi",
+      "Livre 3 - 2. La vérité trop tard",
+      "Livre 3 - 3. Avant De Te Condamner",
+      "Livre 3 - 4. Pardonner Sans Revenir",
+      "Entre les livres 3 et 4. Et si c’était nous_",
+      "Livre 4 - 1. Quand Nos Rêves Se Touchent",
+      "Livre 4 - 2. De l’autre côté du sommeil",
+      "Livre 4 - 3. Ne Te Réveille Pas Encore",
+      "Livre 4 - 4. Retrouve-moi les yeux ouverts",
+      "Entre les livres 4 et 5. Choisis-moi dans cette vie",
+      "Livre 5 - 1. Si Demain Nous Manque",
+      "Livre 5 - 2. Aimer Malgré L’horloge",
+      "Livre 5 - 3. Tout Ce Que Nous Avons Encore",
+      "Livre 5 - 4. Même une seule vie",
+      "Après le Livre 5. 1-Nous nous sommes déjà aimés",
+      "Après le Livre 5. 2-La pièce qui ne devait pas s’ouvrir",
+      "Après le Livre 5. 3-Les pages arrachées de nos vies",
+      "Après le Livre 5. 4-Le premier livre sans auteur",
+      "Après le Livre 5. 5-La dernière page de notre histoire"
+    ]
+  },
   {
     "title": "La vie devant nous · Album 1",
     "artist": "Kaël",
@@ -368,7 +378,7 @@ function renderReleases(today=belgianToday()){
   const title=document.createElement('h3');title.textContent=item.title;card.append(title);
   if(item.releaseDate){const date=document.createElement('p');date.className='meta';date.style.cssText='text-align:center;padding:0 1rem';date.textContent='Sortie : '+releaseDateLabel(item.releaseDate);card.append(date)}
   if(item.tracks.length){const details=document.createElement('details');const summary=document.createElement('summary');summary.textContent='Voir les chansons';details.append(summary);const list=document.createElement('ul');for(const track of item.tracks){const li=document.createElement('li');li.textContent=track;list.append(li)}details.append(list);card.append(details)}
-  if(item.listenUrl){const listen=document.createElement('a');listen.className='button';listen.href=item.listenUrl;listen.target='_blank';listen.rel='noopener noreferrer';listen.textContent='Écouter l’album ↗';listen.setAttribute('aria-label','Écouter '+item.title+' sur Amazon Music');listen.style.margin='1rem';card.append(listen)}
+  if(item.listenUrl){const listen=document.createElement('a');listen.className='button';listen.href=item.listenUrl;listen.target='_blank';listen.rel='noopener noreferrer';listen.textContent=item.listenLabel||'Écouter l’album ↗';listen.setAttribute('aria-label','Écouter '+item.title);listen.style.margin='1rem';card.append(listen)}
   addPurchaseLink(card,item);root.append(card);
  }
  if(upcomingRoot){
