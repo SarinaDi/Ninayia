@@ -2,7 +2,7 @@ const catalogue = [
   {
     "title": "Au-delà des projecteurs · Concert de Shane",
     "artist": "Shane",
-    "releaseDate": "2027-01-06",
+    "releaseDate": "2027-01-10",
     "image": "assets/covers/shane-au-dela-des-projecteurs.webp",
     "tracks": []
   },
